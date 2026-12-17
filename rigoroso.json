@@ -1,44 +1,5 @@
 {
- "atualizado_em": "2026-12-16T17:50:41Z",
+ "atualizado_em": "2026-12-17T10:51:02Z",
  "fonte_atualizada_em": "2026-12-15T17:21:30Z",
- "rows": [
-  {
-   "id": "Girona x Deportivo Alavés 16/12",
-   "dia": "16/12",
-   "hora": "15:00",
-   "jogo": "Girona x Deportivo Alavés",
-   "liga": "Spain · Spain Copa del Rey",
-   "rigoroso": "sim",
-   "betfair": "sim",
-   "p_hist": 70.3,
-   "p_mercado": 62.5,
-   "vantagem_pp": 7.8,
-   "ev_stake_pct": 13.8,
-   "odd_lay_35": 6.34,
-   "odd_saida_60": 2.6,
-   "gols_esperados": 2.75,
-   "liq_ou25": 21.0,
-   "kickoff_utc": "2026-12-16T18:00:00Z",
-   "temporada_pct": 100.0
-  },
-  {
-   "id": "Crystal Palace x Sunderland 16/12",
-   "dia": "16/12",
-   "hora": "16:30",
-   "jogo": "Crystal Palace x Sunderland",
-   "liga": "England · England EFL Cup",
-   "rigoroso": "sim",
-   "betfair": "sim",
-   "p_hist": 74.6,
-   "p_mercado": 59.3,
-   "vantagem_pp": 15.4,
-   "ev_stake_pct": 30.4,
-   "odd_lay_35": 5.44,
-   "odd_saida_60": 2.4,
-   "gols_esperados": 2.52,
-   "liq_ou25": 134.0,
-   "kickoff_utc": "2026-12-16T19:30:00Z",
-   "temporada_pct": 95.0
-  }
- ]
+ "rows": []
 }
